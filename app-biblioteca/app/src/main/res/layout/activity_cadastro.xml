@@ -1,0 +1,20 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FFFAF7">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/cabecalho" android:layout_width="match_parent" android:layout_height="wrap_content" android:textStyle="bold" android:textSize="30sp" android:paddingBottom="8dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="9dp" android:textStyle="bold" android:text="@string/titulo" android:labelFor="@id/titulo"/>
+        <EditText android:id="@+id/titulo" style="@style/Estante.Campo" android:layout_marginTop="4dp" android:padding="10dp" android:background="@drawable/cartao_branco" android:inputType="textCapSentences" android:maxLength="100"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="9dp" android:textStyle="bold" android:text="@string/autor" android:labelFor="@id/autor"/>
+        <EditText android:id="@+id/autor" style="@style/Estante.Campo" android:layout_marginTop="4dp" android:padding="10dp" android:background="@drawable/cartao_branco" android:inputType="textCapWords" android:maxLength="100"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="9dp" android:textStyle="bold" android:text="@string/ano" android:labelFor="@id/ano"/>
+        <EditText android:id="@+id/ano" style="@style/Estante.Campo" android:layout_marginTop="4dp" android:padding="10dp" android:background="@drawable/cartao_branco" android:inputType="number" android:maxLength="4"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="9dp" android:textStyle="bold" android:text="@string/categoria" android:labelFor="@id/categoria"/>
+        <EditText android:id="@+id/categoria" style="@style/Estante.Campo" android:layout_marginTop="4dp" android:padding="10dp" android:background="@drawable/cartao_branco" android:inputType="textCapSentences" android:maxLength="40"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="9dp" android:textStyle="bold" android:text="@string/sinopse" android:labelFor="@id/sinopse"/>
+        <EditText android:id="@+id/sinopse" style="@style/Estante.Campo" android:layout_marginTop="4dp" android:padding="10dp" android:background="@drawable/cartao_branco" android:inputType="textMultiLine|textCapSentences" android:maxLength="1500"/>
+        <Button android:id="@+id/capa" style="?android:attr/borderlessButtonStyle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/escolher_capa"/>
+        <Button android:id="@+id/salvar" style="@style/Estante.Botao" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/salvar"/>
+        <Button android:id="@+id/cancelar" style="?android:attr/borderlessButtonStyle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/cancelar"/>
+    </LinearLayout>
+</ScrollView>

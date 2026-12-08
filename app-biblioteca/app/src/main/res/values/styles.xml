@@ -1,0 +1,32 @@
+<resources>
+    <style name="Theme.Biblioteca" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#A62956</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#331722</item>
+        <item name="android:windowBackground">#FFFAF7</item>
+        <item name="android:textColorPrimary">#351624</item>
+    </style>
+    <style name="Estante.Botao" parent="android:style/Widget.Material.Button">
+        <item name="android:background">@drawable/botao_rosa</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:paddingHorizontal">12dp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="Estante.Campo" parent="android:style/Widget.Material.EditText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+    <style name="Estante.Aba" parent="android:style/Widget.Material.Button.Borderless">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:padding">5dp</item>
+        <item name="android:drawablePadding">3dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+</resources>

@@ -1,0 +1,40 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginHorizontal="4dp" android:layout_marginBottom="9dp"
+    android:background="@drawable/cartao_branco" android:foreground="?android:attr/selectableItemBackground"
+    android:focusable="true" android:orientation="vertical" android:padding="7dp">
+    <FrameLayout android:id="@+id/palco" android:layout_width="match_parent" android:layout_height="134dp">
+        <FrameLayout android:id="@+id/capa" android:layout_width="75dp" android:layout_height="103dp"
+            android:layout_gravity="center" android:clipToOutline="true">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                android:gravity="center" android:orientation="vertical" android:padding="4dp"
+                android:importantForAccessibility="noHideDescendants">
+                <TextView android:id="@+id/capa_titulo" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:gravity="center" android:ellipsize="end"
+                    android:maxLines="3" android:textSize="9sp" android:textStyle="bold"/>
+                <TextView android:id="@+id/simbolo" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:gravity="center"
+                    android:paddingVertical="2dp" android:textSize="18sp"/>
+                <TextView android:id="@+id/capa_autor" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:gravity="center" android:ellipsize="end"
+                    android:maxLines="2" android:textSize="8sp"/>
+            </LinearLayout>
+            <ImageView android:id="@+id/foto" android:layout_width="match_parent" android:layout_height="match_parent"
+                android:importantForAccessibility="no" android:scaleType="centerCrop"/>
+        </FrameLayout>
+        <Button android:id="@+id/favorito" style="?android:attr/borderlessButtonStyle"
+            android:layout_width="48dp" android:layout_height="48dp" android:layout_gravity="top|end"
+            android:minWidth="0dp" android:minHeight="0dp" android:padding="0dp"
+            android:background="@drawable/cartao_branco" android:textSize="22sp" android:textColor="#A12656"/>
+    </FrameLayout>
+    <TextView android:id="@+id/categoria" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="7dp" android:paddingHorizontal="3dp" android:textSize="12sp"
+        android:textStyle="bold" android:textColor="#A12656" android:maxLines="1" android:ellipsize="end"/>
+    <TextView android:id="@+id/titulo" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="2dp" android:paddingHorizontal="3dp" android:textColor="#331722" android:textStyle="bold"
+        android:textSize="16sp" android:minLines="2" android:maxLines="3" android:ellipsize="end"/>
+    <TextView android:id="@+id/autor_ano" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingHorizontal="3dp" android:paddingBottom="3dp"
+        android:minLines="2" android:maxLines="2" android:ellipsize="end"
+        android:textColor="#725563" android:textSize="12sp"/>
+</LinearLayout>

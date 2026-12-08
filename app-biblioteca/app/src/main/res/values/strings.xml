@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Minha Estante</string>
+    <string name="buscar">Buscar por título ou autor</string>
+    <string name="adicionar">Novo livro</string>
+    <string name="adicionar_topo">+ Novo livro</string>
+    <string name="minha_biblioteca">Minha biblioteca</string>
+    <string name="resumo_biblioteca">%1$s no catálogo · %2$s</string>
+    <string name="filtro_todas">Todas</string>
+    <string name="editar">Editar livro</string>
+    <string name="titulo">Título</string>
+    <string name="autor">Autor</string>
+    <string name="ano">Ano de publicação</string>
+    <string name="categoria">Categoria</string>
+    <string name="sinopse">Sinopse (opcional)</string>
+    <string name="escolher_capa">Escolher foto da capa</string>
+    <string name="trocar_capa">Trocar foto da capa</string>
+    <string name="salvar">Salvar livro</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="sem_resultados">Nenhum livro encontrado.</string>
+    <string name="sem_favoritos">Toque no coração de um livro para adicioná-lo aos favoritos.</string>
+    <string name="inicio">Início</string>
+    <string name="destaques">Livros em destaque</string>
+    <string name="ver_catalogo">Ver catálogo</string>
+    <string name="detalhes_livro">Detalhes do livro</string>
+    <string name="catalogo">Catálogo</string>
+    <string name="favoritos">Favoritos</string>
+    <string name="todas">Todas as categorias</string>
+    <string name="obrigatorio">Preencha este campo.</string>
+    <string name="ano_invalido">Informe um ano entre 1 e %1$d.</string>
+    <string name="capa_indisponivel">Não foi possível usar esta foto.</string>
+    <string name="favoritar">Adicionar aos favoritos</string>
+    <string name="desfavoritar">Remover dos favoritos</string>
+    <string name="voltar">Voltar ao catálogo</string>
+    <string name="sem_sinopse">Sem sinopse.</string>
+    <string name="autor_ano">%1$s · %2$d</string>
+    <string name="favorito_cheio">♥</string>
+    <string name="favorito_vazio">♡</string>
+    <string name="capa_padrao">✦</string>
+    <string name="ouvir_dados">Ouvir dados</string>
+    <string name="parar_audio">Parar áudio</string>
+    <string name="audio_carregando">Preparando a leitura em voz alta.</string>
+    <string name="audio_indisponivel">Confira se há uma voz em português instalada no dispositivo.</string>
+    <string name="narracao_livro">Título: %1$s. Autor: %2$s. Ano de publicação: %3$d. Categoria: %4$s.</string>
+    <string name="narracao_sinopse">Sinopse: %1$s</string>
+    <plurals name="quantidade_favoritos">
+        <item quantity="one">%d favorito</item>
+        <item quantity="other">%d favoritos</item>
+    </plurals>
+    <plurals name="quantidade">
+        <item quantity="one">%d livro</item>
+        <item quantity="other">%d livros</item>
+    </plurals>
+</resources>
